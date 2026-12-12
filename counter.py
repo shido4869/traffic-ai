@@ -6,9 +6,14 @@ import cv2
 from ultralytics import YOLO
 
 #CẤU HÌNH
-SOURCE = 0                # 0 = webcam. Khi có video: "video.mp4"
-CLASSES = [0]             # 0 = người (test webcam). Giao thông: [2, 3, 5, 7]
-LINE_MODE = "vertical"
+#SOURCE = 0                # 0 = webcam. Khi có video: "video.mp4"
+#CLASSES = [0]             # 0 = người (test webcam). Giao thông: [2, 3, 5, 7]
+#LINE_MODE = "vertical"
+
+SOURCE = "video.mp4"
+CLASSES = [2, 3, 5, 7]
+LINE_MODE = "horizontal"
+
 LINE_RATIO = 0.5          # vị trí vạch: 0.5 = giữa khung hình
 
 
